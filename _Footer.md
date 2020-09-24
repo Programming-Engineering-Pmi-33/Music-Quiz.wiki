@@ -1,1 +1,1 @@
-![UML Diagram](https://drive.google.com/file/d/1Pg3zKtQoNkK4d4-DiKqtQRCMhH6XAFyc/view?usp=sharing)
+![UML Diagram](<iframe src="https://drive.google.com/file/d/1Pg3zKtQoNkK4d4-DiKqtQRCMhH6XAFyc/preview" width="640" height="480"></iframe>)
